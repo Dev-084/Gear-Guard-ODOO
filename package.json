@@ -1,0 +1,30 @@
+{
+  "name": "gearguard",
+  "version": "1.0.0",
+  "description": "GearGuard Maintenance Tracker - Full Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "concurrently \"npm run server:prod\" \"npm run client:prod\"",
+    "server:prod": "cd backend && npm start",
+    "client:prod": "cd frontend && npm start"
+  },
+  "keywords": [
+    "maintenance",
+    "tracker",
+    "mern",
+    "react",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "mongoose": "^9.0.2"
+  }
+}
